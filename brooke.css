@@ -209,3 +209,17 @@ a:focus-visible, button:focus-visible { outline-color: #7266bf; }
   .portrait-card { height: 440px; }
   .life-gallery { grid-template-columns: 1fr; }
 }
+
+/* Reader feedback project and fellowship entry */
+@media (min-width: 761px) {
+  .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.fellowship { margin-bottom: 32px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.fellowship .status { font-size: 12px; vertical-align: middle; white-space: nowrap; }
+
+.book-art { background: #dae6e3; color: #294e4b; }
+.traffic-art { background: #f6e2d6; color: #833e19; }
+.credential, .institution { display: flex; align-items: center; gap: 12px; }
+.org-mark { width: 32px; height: 32px; flex: 0 0 32px; object-fit: contain; }
+.org-mark[hidden] { display: none; }
+.credential-copy > span { display: block; color: var(--muted); font-size: 13px; }
